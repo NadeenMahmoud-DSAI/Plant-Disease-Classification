@@ -1,0 +1,24 @@
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Downloaded data and generated outputs
+plant_data/
+plant_outputs/
+plant_smoke_outputs/
+*.part
+
+# Local model weights and feature caches
+*.pt
+*.pth
+*.joblib
+*.npy
+*.npz
+
+# Operating system files
+.DS_Store
+Thumbs.db
